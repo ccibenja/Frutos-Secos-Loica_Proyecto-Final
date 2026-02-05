@@ -1,0 +1,97 @@
+@use '../base/variables' as *;
+
+.contenedor {
+    background: white;
+    width: 100%;
+    max-width: 1200px;
+    margin: 1.6em auto;
+    display: grid;
+    gap: 1.6em;
+    grid-template-columns: repeat(5, 1fr);
+
+    > .headerp,
+    > .content,
+    > .sbar,
+    > .footerp,
+    > .div1 {
+        background: #ffffff;
+        padding: 20px;
+        border: 1px solid black;
+    }
+
+    // Header y Footer específicos del grid
+    .headerp,
+    .footerp {
+        padding: 10px;
+        grid-column: 1/6;
+        background: $color-accent;
+        color: white;
+    }
+
+    > .content {
+        grid-column: span 3;
+        
+        .article {
+            background: grey;
+            padding: 20px;
+            margin-top: 7px;
+            color: white;
+
+            h1, p {
+                padding: 10px;
+            }
+        }
+        
+        // Responsive interno
+        @media (max-width: 768px) {
+            grid-column: 1/-1;
+        }
+    }
+
+    > .sbar {
+        grid-column: span 2;
+        background: grey;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+
+        img {
+            width: 80%;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+            margin-top: 5px;
+        }
+
+        @media (max-width: 768px) {
+            grid-column: 1/-1;
+        }
+    }
+
+    > .post {
+        background: grey;
+        color: white;
+        height: 180px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.5s ease;
+
+        img {
+            width: 150px;
+            margin-top: 5px;
+        }
+
+        &:hover {
+            cursor: pointer;
+            color: black;
+            background: white;
+        }
+
+        @media (max-width: 768px) {
+            grid-column: 1/-1;
+        }
+    }
+}

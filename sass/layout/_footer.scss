@@ -1,0 +1,24 @@
+@use '../base/variables' as *;
+
+.footer, 
+.footerp, 
+.footer_contact {
+    padding: 10px;
+    text-align: left;
+    background: $color-accent;
+    color: white;
+}
+
+.footerp_contacto,
+.ul_contacto {
+    padding: 30px;
+    background: $color-accent;
+    color: white;
+}
+
+// Corrección para media queries del footer de contacto
+@media (max-width: 768px) {
+    .footer_contacto {
+        grid-column: 1/-1;
+    }
+}

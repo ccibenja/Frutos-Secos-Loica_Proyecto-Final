@@ -1,0 +1,14 @@
+@use '../base/variables' as *;
+
+#contacto {
+    height: 100%;
+    background: #686767;
+    border-radius: 1em;
+    margin: 1em;
+    padding-left: 15px;
+}
+
+.form-group {
+    flex-grow: 1;
+    flex-shrink: 1;
+}
